@@ -1,0 +1,20 @@
+.about-section {
+  padding-top: 64px;
+}
+
+.section-header {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.about-card {
+  margin-top: 24px;
+  padding: 32px;
+}
+
+.about-text {
+  font-size: 15px;
+  line-height: 24.4px;
+  color: var(--text-body);
+}

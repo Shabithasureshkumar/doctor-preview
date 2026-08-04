@@ -1,0 +1,53 @@
+.avail-section {
+  padding-top: 64px;
+}
+
+.avail-card {
+  margin-top: 24px;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.avail-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.avail-day {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #0F172B;
+}
+
+.avail-slots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.slot-btn {
+  padding: 8px 16px;
+  border-radius: 18px;
+  background: #FFFFFF;
+  box-shadow: 0 0 0 1px #e2e8f0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #314158;
+  transition: all 0.15s ease;
+}
+
+.slot-btn:hover {
+  box-shadow: 0 0 0 1px #10BEDC;
+}
+
+.slot-btn.active {
+  background: linear-gradient(110deg, #10BEDC 0%, #37CBEC 100%);
+  box-shadow: 0 4px 6px -4px rgba(97, 95, 255, 0.25), 0 10px 15px -3px rgba(97, 95, 255, 0.25);
+  color: #FFFFFF;
+}

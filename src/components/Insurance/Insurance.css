@@ -1,0 +1,49 @@
+.insurance-section {
+  flex: 1 1 604px;
+  min-width: 300px;
+  padding-top: 88px;
+}
+
+.insurance-card {
+  padding: 24px;
+}
+
+.insurance-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.insurance-header h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #0F172B;
+}
+
+.insurance-grid {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.insurance-pill {
+  height: 64px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.8);
+  box-shadow: 0 0 0 1px rgba(226, 232, 240, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+  color: #314158;
+  padding: 8px;
+}
+
+@media (max-width: 780px) {
+  .insurance-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

@@ -1,0 +1,51 @@
+.exp-section {
+  padding-top: 64px;
+}
+
+.exp-grid {
+  margin-top: 24px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.exp-card {
+  padding: 24px;
+}
+
+.exp-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #E0F6FF 0%, #DFF8FE 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.exp-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.exp-place {
+  padding-top: 0;
+  font-size: 14px;
+  color: var(--text-body);
+}
+
+.exp-period {
+  display: inline-block;
+  margin-top: 8px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #90A1B9;
+}
+
+@media (max-width: 900px) {
+  .exp-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,236 @@
+.doctor-profile {
+  padding-top: 32px;
+}
+
+.profile-card {
+  position: relative;
+  overflow: hidden;
+  padding: 40px 32px;
+}
+
+.profile-glow {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 322px;
+  height: 327px;
+  background: linear-gradient(135deg, #10BEDC 0%, #6DF5FF 100%);
+  opacity: 0.2;
+  filter: blur(80px);
+  border-radius: 22px;
+  pointer-events: none;
+}
+
+.profile-content {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 42px;
+  flex-wrap: wrap;
+}
+
+.profile-info {
+  flex: 1 1 480px;
+  min-width: 280px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.profile-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.doctor-name {
+  font-size: 36px;
+  font-weight: 800;
+  letter-spacing: -0.9px;
+  color: var(--text-dark);
+  line-height: 40px;
+}
+
+.doctor-title {
+  padding-top: 4px;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  background: linear-gradient(95deg, #3893D4 0%, #81A8FB 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.doctor-credentials {
+  padding-top: 8px;
+  font-size: 14px;
+  color: var(--text-body);
+  line-height: 20px;
+}
+
+.badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 0;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: 9999px;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  white-space: nowrap;
+}
+
+.badge-amber {
+  background: #FFFBEB;
+  color: #BB4D00;
+  box-shadow: 0 0 0 1px #fee685;
+}
+
+.badge-blue {
+  background: #F0FFFF;
+  color: #10BEDC;
+  box-shadow: 0 0 0 1px #b8e6fe;
+}
+
+.badge-cyan {
+  background: #EEFDFF;
+  color: #10BEDC;
+  box-shadow: 0 0 0 1px #c6d2ff;
+}
+
+.info-tiles {
+  display: flex;
+  gap: 15px;
+  padding: 12px 0 4px 0;
+  flex-wrap: wrap;
+}
+
+.info-tile {
+  width: 139px;
+  padding: 16px;
+  border-radius: 18px;
+  background: #EEFDFF;
+  box-shadow: 0 0 0 1px rgba(226, 232, 240, 0.7);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.tile-label {
+  font-size: 12px;
+  color: #62748E;
+}
+
+.tile-value {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.tile-value--teal {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--teal);
+}
+
+.action-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-top: 12px;
+  flex-wrap: wrap;
+}
+
+.btn-primary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 24px;
+  border-radius: 15px;
+  background: linear-gradient(104deg, #10BEDC 0%, #6DF5FF 100%);
+  box-shadow: 0 10px 15px -3px rgba(95, 188, 255, 0.25);
+  color: #FFFFFF;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.btn-secondary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: 9999px;
+  background: #FFFFFF;
+  box-shadow: 0 0 0 1px #e2e8f0;
+  color: #314158;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.btn-secondary:hover {
+  background: #f8fafc;
+}
+
+.profile-image-wrap {
+  position: relative;
+  width: 322px;
+  height: 351px;
+  flex-shrink: 0;
+}
+
+.profile-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 25px;
+  box-shadow: 0 9px 12px -7px rgba(0,0,0,0.1), 0 23px 29px -6px rgba(0,0,0,0.1);
+}
+
+.image-badge {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 9999px;
+  font-size: 12px;
+  font-weight: 600;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.image-badge--verified {
+  top: 22px;
+  left: 10px;
+  background: rgba(255, 255, 255, 0.9);
+  color: var(--teal);
+}
+
+.image-badge--available {
+  bottom: 22px;
+  right: 20px;
+  background: rgba(0, 168, 107, 0.95);
+  color: #FFFFFF;
+}
+
+@media (max-width: 900px) {
+  .profile-content {
+    flex-direction: column-reverse;
+  }
+  .profile-image-wrap {
+    width: 100%;
+    max-width: 322px;
+    margin: 0 auto;
+  }
+}

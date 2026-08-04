@@ -1,0 +1,25 @@
+.app {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.main-content {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px 48px 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.clinic-insurance-row {
+  display: flex;
+  gap: 24px;
+  padding-top: 64px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 900px) {
+  .clinic-insurance-row {
+    padding-top: 40px;
+  }
+}

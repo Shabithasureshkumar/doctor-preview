@@ -1,0 +1,68 @@
+.clinic-section {
+  flex: 1 1 604px;
+  min-width: 300px;
+}
+
+.clinic-card {
+  margin-top: 24px;
+  padding: 24px;
+}
+
+.clinic-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.clinic-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #10BEDC 0%, #37CBEC 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  filter: brightness(1.4) saturate(0);
+  background: #EEFDFF;
+}
+
+.clinic-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: #0F172B;
+}
+
+.clinic-address {
+  margin-top: 4px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 14px;
+  color: #62748E;
+}
+
+.clinic-amenities {
+  margin-top: 24px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.amenity-pill {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.7);
+  box-shadow: 0 0 0 1px rgba(226, 232, 240, 0.7);
+  font-size: 14px;
+  color: #314158;
+}
+
+@media (max-width: 560px) {
+  .clinic-amenities {
+    grid-template-columns: 1fr;
+  }
+}

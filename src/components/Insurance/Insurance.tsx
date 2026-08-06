@@ -1,6 +1,5 @@
-import React from 'react'
 import { ShieldCheck } from 'lucide-react'
-import { insurances } from '../../data/doctor.js'
+import { insurances } from '../../data/doctor.ts'
 import './Insurance.css'
 
 function Insurance() {

@@ -43,3 +43,13 @@
   line-height: 22.75px;
   color: #45656C;
 }
+
+@media (max-width: 430px) {
+  .faq-question {
+    padding: 16px 18px;
+    font-size: 15px;
+  }
+  .faq-answer {
+    padding: 0 18px 16px 18px;
+  }
+}

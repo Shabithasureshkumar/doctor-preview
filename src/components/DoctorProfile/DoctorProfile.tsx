@@ -1,4 +1,3 @@
-import React from 'react'
 import {
   Star,
   Globe2,
@@ -12,7 +11,7 @@ import {
   BadgeCheck,
 } from 'lucide-react'
 
-import { doctor } from '../../data/doctor.js'
+import { doctor } from '../../data/doctor.ts'
 import doctorImg from '../../assets/images/doctor.png'
 import './DoctorProfile.css'
 

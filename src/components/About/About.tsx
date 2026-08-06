@@ -1,5 +1,4 @@
-import React from 'react'
-import { doctor } from '../../data/doctor.js'
+import { doctor } from '../../data/doctor.ts'
 import './About.css'
 
 function About() {

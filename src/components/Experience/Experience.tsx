@@ -1,6 +1,5 @@
-import React from 'react'
 import { Building2 } from 'lucide-react'
-import { experience } from '../../data/doctor.js'
+import { experience } from '../../data/doctor.ts'
 import './Experience.css'
 
 function Experience() {

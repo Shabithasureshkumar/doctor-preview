@@ -1,13 +1,13 @@
-import React, { useState } from 'react'
-import * as Icons from 'lucide-react'
-import { ChevronDown } from 'lucide-react'
-import { services } from '../../data/doctor.js'
+import { useState } from 'react'
+import { Sparkles, ChevronDown } from 'lucide-react'
+import { services } from '../../data/doctor.ts'
+import { getIcon } from '../../utils/icons.ts'
 import './Services.css'
 
 function Services() {
-  const [openIndex, setOpenIndex] = useState(null)
+  const [openIndex, setOpenIndex] = useState<number | null>(null)
 
-  const toggle = (idx) => {
+  const toggle = (idx: number) => {
     setOpenIndex(openIndex === idx ? null : idx)
   }
 
@@ -19,7 +19,7 @@ function Services() {
       </div>
       <div className="services-grid">
         {services.map((item, idx) => {
-          const Icon = Icons[item.icon] || Icons.Sparkles
+          const Icon = getIcon(item.icon, Sparkles)
           const isOpen = openIndex === idx
           return (
             <button

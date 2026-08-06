@@ -1,7 +1,6 @@
-import React from 'react'
-import * as Icons from 'lucide-react'
-import { MapPin, Building2 } from 'lucide-react'
-import { clinic } from '../../data/doctor.js'
+import { CheckCircle2, MapPin, Building2 } from 'lucide-react'
+import { clinic } from '../../data/doctor.ts'
+import { getIcon } from '../../utils/icons.ts'
 import './Clinic.css'
 
 function Clinic() {
@@ -27,7 +26,7 @@ function Clinic() {
 
         <div className="clinic-amenities">
           {clinic.amenities.map((a) => {
-            const Icon = Icons[a.icon] || Icons.CheckCircle2
+            const Icon = getIcon(a.icon, CheckCircle2)
             return (
               <div key={a.label} className="amenity-pill">
                 <Icon size={16} color="#10BEDC" />

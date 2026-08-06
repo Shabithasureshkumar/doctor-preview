@@ -1,6 +1,6 @@
-import React from 'react'
-import * as Icons from 'lucide-react'
-import { specializations } from '../../data/doctor.js'
+import { Stethoscope } from 'lucide-react'
+import { specializations } from '../../data/doctor.ts'
+import { getIcon } from '../../utils/icons.ts'
 import './Specializations.css'
 
 function Specializations() {
@@ -12,7 +12,7 @@ function Specializations() {
       </div>
       <div className="spec-grid">
         {specializations.map((item) => {
-          const Icon = Icons[item.icon] || Icons.Stethoscope
+          const Icon = getIcon(item.icon, Stethoscope)
           return (
             <div key={item.label} className="spec-card glass-card">
               <div className="spec-icon">

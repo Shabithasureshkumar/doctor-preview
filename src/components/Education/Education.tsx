@@ -1,6 +1,5 @@
-import React from 'react'
 import { GraduationCap } from 'lucide-react'
-import { education } from '../../data/doctor.js'
+import { education } from '../../data/doctor.ts'
 import './Education.css'
 
 function Education() {

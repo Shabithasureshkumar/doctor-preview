@@ -1,6 +1,7 @@
-import React, { useState } from 'react'
-import * as Icons from 'lucide-react'
-import { consultationOptions } from '../../data/doctor.js'
+import { useState } from 'react'
+import { Video } from 'lucide-react'
+import { consultationOptions } from '../../data/doctor.ts'
+import { getIcon } from '../../utils/icons.ts'
 import './Consultation.css'
 
 function Consultation() {
@@ -14,7 +15,7 @@ function Consultation() {
       </div>
       <div className="consult-grid">
         {consultationOptions.map((opt, idx) => {
-          const Icon = Icons[opt.icon] || Icons.Video
+          const Icon = getIcon(opt.icon, Video)
           const isSelected = selected === idx
           return (
             <div key={opt.title} className={`consult-card glass-card ${isSelected ? 'selected' : ''}`}>

@@ -142,3 +142,10 @@
     min-height: auto;
   }
 }
+
+@media (max-width: 430px) {
+  .reviews-summary,
+  .review-card {
+    padding: 20px;
+  }
+}

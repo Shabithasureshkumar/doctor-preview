@@ -16,6 +16,19 @@
   gap: 32px;
 }
 
+@media (max-width: 430px) {
+  .edu-card {
+    padding: 20px;
+  }
+  .edu-list {
+    padding-left: 24px;
+    gap: 28px;
+  }
+  .edu-marker {
+    left: -33px;
+  }
+}
+
 .edu-item {
   position: relative;
 }

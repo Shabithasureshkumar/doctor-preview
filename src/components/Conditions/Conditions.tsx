@@ -1,6 +1,6 @@
-import React, { useState, useMemo } from 'react'
+import { useState, useMemo, type ChangeEvent } from 'react'
 import { Search } from 'lucide-react'
-import { conditions } from '../../data/doctor.js'
+import { conditions } from '../../data/doctor.ts'
 import './Conditions.css'
 
 function Conditions() {
@@ -10,6 +10,10 @@ function Conditions() {
     () => conditions.filter((c) => c.toLowerCase().includes(query.toLowerCase())),
     [query]
   )
+
+  const handleChange = (e: ChangeEvent<HTMLInputElement>) => {
+    setQuery(e.target.value)
+  }
 
   return (
     <section className="cond-section">
@@ -24,7 +28,7 @@ function Conditions() {
             type="text"
             placeholder="Search conditions…"
             value={query}
-            onChange={(e) => setQuery(e.target.value)}
+            onChange={handleChange}
           />
         </div>
         <div className="cond-tags">

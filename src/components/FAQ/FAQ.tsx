@@ -1,12 +1,12 @@
-import React, { useState } from 'react'
+import { useState } from 'react'
 import { ChevronDown } from 'lucide-react'
-import { faqs } from '../../data/doctor.js'
+import { faqs } from '../../data/doctor.ts'
 import './FAQ.css'
 
 function FAQ() {
-  const [openIndex, setOpenIndex] = useState(0)
+  const [openIndex, setOpenIndex] = useState<number | null>(0)
 
-  const toggle = (idx) => {
+  const toggle = (idx: number) => {
     setOpenIndex(openIndex === idx ? null : idx)
   }
 

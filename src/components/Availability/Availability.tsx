@@ -1,10 +1,15 @@
-import React, { useState } from 'react'
+import { useState } from 'react'
 import { CalendarDays } from 'lucide-react'
-import { availability } from '../../data/doctor.js'
+import { availability } from '../../data/doctor.ts'
 import './Availability.css'
 
+interface SelectedSlot {
+  day: string
+  slot: string
+}
+
 function Availability() {
-  const [selected, setSelected] = useState({ day: 'Today', slot: '09:00 AM' })
+  const [selected, setSelected] = useState<SelectedSlot>({ day: 'Today', slot: '09:00 AM' })
 
   return (
     <section className="avail-section">

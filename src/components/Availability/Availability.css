@@ -10,6 +10,16 @@
   gap: 24px;
 }
 
+@media (max-width: 430px) {
+  .avail-card {
+    padding: 20px;
+  }
+  .slot-btn {
+    padding: 8px 14px;
+    font-size: 13px;
+  }
+}
+
 .avail-group {
   display: flex;
   flex-direction: column;

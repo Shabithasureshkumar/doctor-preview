@@ -1,6 +1,5 @@
-import React from 'react'
 import { Star } from 'lucide-react'
-import { reviewsSummary, reviews } from '../../data/doctor.js'
+import { reviewsSummary, reviews } from '../../data/doctor.ts'
 import './Reviews.css'
 
 function Reviews() {

@@ -1,6 +1,5 @@
-import React from 'react'
 import { HeartPulse } from 'lucide-react'
-import { navLinks } from '../../data/doctor.js'
+import { navLinks } from '../../data/doctor.ts'
 import './Header.css'
 
 function Header() {

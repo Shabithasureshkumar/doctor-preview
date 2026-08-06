@@ -44,7 +44,13 @@
   color: #90A1B9;
 }
 
-@media (max-width: 900px) {
+@media (max-width: 1024px) {
+  .exp-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
   .exp-grid {
     grid-template-columns: 1fr;
   }

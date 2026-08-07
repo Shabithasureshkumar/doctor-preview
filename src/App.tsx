@@ -13,13 +13,12 @@ import Clinic from './components/Clinic/Clinic.tsx'
 import Insurance from './components/Insurance/Insurance.tsx'
 import FAQ from './components/FAQ/FAQ.tsx'
 import Footer from './components/Footer/Footer.tsx'
-import './App.css'
 
 function App() {
   return (
-    <div className="app">
+    <div className="w-full min-h-screen overflow-x-hidden">
       <Header />
-      <main className="main-content">
+      <main className="max-w-[1280px] mx-auto w-full flex flex-col px-6 pb-12 max-[430px]:px-4 max-[430px]:pb-8">
         <DoctorProfile />
         <About />
         <Specializations />
@@ -30,7 +29,7 @@ function App() {
         <Reviews />
         <Availability />
         <Consultation />
-        <div className="clinic-insurance-row">
+        <div className="flex flex-col gap-6 pt-16 max-[900px]:pt-10 min-[1024px]:flex-row min-[1024px]:flex-wrap">
           <Clinic />
           <Insurance />
         </div>

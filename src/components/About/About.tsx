@@ -1,15 +1,15 @@
 import { doctor } from '../../data/doctor.ts'
-import './About.css'
+import { glassCard, sectionEyebrow, sectionHeading, sectionHeader } from '../../styles/shared.ts'
 
 function About() {
   return (
-    <section className="about-section">
-      <div className="section-header">
-        <span className="section-eyebrow">About</span>
-        <h2 className="section-heading">A patient-first approach to modern medicine</h2>
+    <section className="pt-16">
+      <div className={sectionHeader}>
+        <span className={sectionEyebrow}>About</span>
+        <h2 className={sectionHeading}>A patient-first approach to modern medicine</h2>
       </div>
-      <div className="about-card glass-card">
-        <p className="about-text">{doctor.about}</p>
+      <div className={`${glassCard} mt-6 p-5 min-[431px]:p-8`}>
+        <p className="text-[15px] leading-[24.4px] text-[#45656C]">{doctor.about}</p>
       </div>
     </section>
   )
